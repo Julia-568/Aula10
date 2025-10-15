@@ -1,0 +1,44 @@
+package Aula10;
+
+public class Funcionario2 {
+	
+	private int id;
+
+	private String nome;
+	private String telefone;
+	private int matricula;
+	private String endereco;
+	
+	public Funcionario2(int id, String nome, String telefone, int matricula, String endereco) {
+		this.id = id;
+		this.nome = nome;
+		this.telefone = telefone;
+		this.matricula = matricula;
+		this.endereco = endereco;
+	}
+	
+	public double calculoSalario() {
+		return 0;
+	}
+
+	public int getId() {
+		return id;
+	}
+	
+	public String getNome() {
+		return nome;
+	}
+	
+	public String getTelefone() {
+		return telefone;
+	}
+	
+	public int getMatricula() {
+		return matricula;
+	}
+	
+	public String getEndereco() {
+		return endereco;
+	}
+
+}
